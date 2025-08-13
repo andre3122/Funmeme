@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FUNMEME — The Ultimate Fun Meme Token</title>
+    <meta name="description" content="FUNMEME is the good-vibes meme token. Join the presale, check tokenomics, and hop into our community." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta property="og:title" content="FUNMEME — The Ultimate Fun Meme Token">
+    <meta property="og:description" content="Join the FUNMEME presale. Fair, fun, and degen-friendly."/>
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://dummyimage.com/1200x630/111827/ffffff&text=FUNMEME"/>
+    <style>
+      :root{ color-scheme: dark; }
+      html, body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+      .glass { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); backdrop-filter: blur(10px); }
+      .shine { position: relative; overflow: hidden; }
+      .shine:after { content: ""; position: absolute; inset: 0; background: radial-gradient(1200px 400px at var(--mx,50%) -10%, rgba(255,255,255,0.12), transparent 40%); pointer-events: none; transition: 150ms; }
+    </style>
+  </head>
+  <body class="bg-[#07070A] text-white">
+    <!-- Aurora background -->
+    <div class="fixed inset-0 -z-10 overflow-hidden opacity-60">
+      <div class="absolute -top-40 -left-20 w-[60rem] h-[60rem] bg-gradient-to-tr from-fuchsia-600 via-purple-500 to-cyan-400 blur-3xl opacity-30 rounded-full"></div>
+      <div class="absolute top-20 right-0 w-[40rem] h-[40rem] bg-gradient-to-br from-emerald-400 to-sky-500 blur-3xl opacity-20 rounded-full"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-black/40 backdrop-blur border-b border-white/5">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <a href="#" class="flex items-center gap-3">
+            <div class="h-8 w-8 rounded-xl bg-gradient-to-br from-cyan-400 to-fuchsia-500"></div>
+            <span class="font-extrabold tracking-tight text-xl">FUN<span class="text-fuchsia-400">MEME</span></span>
+          </a>
+          <nav class="hidden md:flex items-center gap-8 text-sm text-white/80">
+            <a href="#presale" class="hover:text-white">Presale</a>
+            <a href="#tokenomics" class="hover:text-white">Tokenomics</a>
+            <a href="#howto" class="hover:text-white">How to Buy</a>
+            <a href="#roadmap" class="hover:text-white">Roadmap</a>
+            <a href="#faq" class="hover:text-white">FAQ</a>
+          </nav>
+          <div class="flex items-center gap-3">
+            <a id="buyTop" href="#presale" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-cyan-400 to-fuchsia-500 px-4 py-2 text-sm font-semibold text-black hover:opacity-90">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M2 4h2l3.6 7.59-1.35 2.45A2 2 0 0 0 6 16a2 2 0 0 0 2 2h12v-2H8.42a.25.25 0 0 1-.22-.37l.94-1.63H18a2 2 0 0 0 1.79-1.11l3.1-6.22A1 1 0 0 0 22 5H6.21l-.94-2H2z"/></svg>
+              Buy Now
+            </a>
+            <button class="md:hidden inline-flex h-9 w-9 items-center justify-center rounded-xl glass" id="openMenu" aria-label="Open Menu">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="h-5 w-5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- mobile menu -->
+      <div id="mobileMenu" class="hidden border-t border-white/5 md:hidden bg-black/60 backdrop-blur">
+        <nav class="mx-auto max-w-7xl px-4 py-4 grid gap-3 text-sm text-white/80">
+          <a href="#presale" class="hover:text-white">Presale</a>
+          <a href="#tokenomics" class="hover:text-white">Tokenomics</a>
+          <a href="#howto" class="hover:text-white">How to Buy</a>
+          <a href="#roadmap" class="hover:text-white">Roadmap</a>
+          <a href="#faq" class="hover:text-white">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-white/60 mb-3">Fun • Fair • Frenzy</p>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+              Meet <span class="bg-gradient-to-r from-cyan-400 via-sky-400 to-fuchsia-500 bg-clip-text text-transparent">FUNMEME</span>,
+              the good‑vibes meme token
+            </h1>
+            <p class="mt-5 text-white/80 max-w-xl">We’re here for the laughs—and the moon missions. Jump into our presale, grab your bag, and let’s build a community that ships memes and milestones.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#presale" class="shine inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold text-black bg-gradient-to-r from-cyan-400 to-fuchsia-500">
+                Join Presale
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M13 5h7v7h-2V8.41l-9.29 9.3-1.42-1.42 9.3-9.29H13V5z"/></svg>
+              </a>
+              <a id="tgLink" href="https://t.me/funmeme" target="_blank" class="inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold glass">
+                Join Telegram
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M9.04 15.64 8.86 18a1 1 0 0 0 1.58.86l2.26-1.6 3.75 2.76a1 1 0 0 0 1.56-.63l3.99-16a1 1 0 0 0-1.37-1.15L2.6 9.3a1 1 0 0 0 .02 1.85l4.46 1.73 10.35-6.43-8.39 9.19Z"/></svg>
+              </a>
+              <a id="xLink" href="https://x.com/funmeme" target="_blank" class="inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold glass">X (Twitter)</a>
+            </div>
+            <div class="mt-6 flex items-center gap-3 text-xs text-white/60">
+              <span class="inline-flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span> Audited soon</span>
+              <span>•</span>
+              <span>LP locked on launch</span>
+              <span>•</span>
+              <span>0% team tokens vested 🔒</span>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="glass rounded-3xl p-6 md:p-8 shadow-2xl border border-white/10">
+              <div class="flex items-center justify-between">
+                <h3 class="text-xl font-bold">FUNMEME Presale</h3>
+                <span class="text-xs text-white/60">Live now</span>
+              </div>
+              <div class="mt-5 grid grid-cols-2 gap-4 text-sm">
+                <div class="rounded-2xl glass p-4">
+                  <p class="text-white/60">Price / FUN</p>
+                  <p class="mt-1 text-2xl font-extrabold" id="price">$0.0005</p>
+                </div>
+                <div class="rounded-2xl glass p-4">
+                  <p class="text-white/60">Chain</p>
+                  <p class="mt-1 text-2xl font-extrabold" id="chain">Ethereum</p>
+                </div>
+                <div class="rounded-2xl glass p-4 col-span-2">
+                  <p class="text-white/60">Contract</p>
+                  <div class="mt-1 flex items-center gap-2">
+                    <code id="contract" class="text-sm break-all">0xYourContractSoon000000000000000000000FUN</code>
+                    <button id="copyBtn" class="ml-auto inline-flex items-center gap-2 rounded-xl px-3 py-1.5 text-xs font-semibold bg-white/10 hover:bg-white/20">
+                      Copy
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-6">
+                <div class="flex items-center justify-between text-sm">
+                  <span class="text-white/70">Raised</span>
+                  <span id="raisedLabel" class="font-semibold">$42,000 / $300,000</span>
+                </div>
+                <div class="mt-2 h-3 rounded-full bg-white/10 overflow-hidden">
+                  <div id="progressBar" class="h-full bg-gradient-to-r from-emerald-400 to-cyan-400" style="width:14%"></div>
+                </div>
+              </div>
+              <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                <a id="buyBtn" href="https://app.uniswap.org/#/swap?outputCurrency=0xYourContractSoon000000000000000000000FUN" target="_blank" class="shine flex items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold text-black bg-gradient-to-r from-cyan-400 to-fuchsia-500">
+                  Buy on Uniswap
+                </a>
+                <a href="https://www.dextools.io/" target="_blank" class="flex items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold glass">Track on DexTools</a>
+              </div>
+              <p class="mt-4 text-xs text-white/60">* Demo values. Replace contract, price, and links when live.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee / Highlights -->
+    <div class="border-y border-white/10 bg-white/5 py-2">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex gap-8 overflow-x-auto whitespace-nowrap text-xs md:text-sm text-white/70">
+          <span>🚀 Fair launch vibes</span>
+          <span>🎯 Community first</span>
+          <span>🔒 LP Lock</span>
+          <span>🧱 No team dump</span>
+          <span>🛡️ Audit on the way</span>
+          <span>📈 Meme utility coming</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tokenomics -->
+    <section id="tokenomics" class="py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-extrabold">Tokenomics</h2>
+          <p class="mt-3 text-white/70">Simple, transparent, sustainable. Numbers you can screenshot.</p>
+        </div>
+        <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="glass rounded-3xl p-6">
+            <p class="text-white/60 text-sm">Total Supply</p>
+            <p class="mt-2 text-2xl font-extrabold">1,000,000,000 FUN</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <p class="text-white/60 text-sm">Presale</p>
+            <p class="mt-2 text-2xl font-extrabold">30%</p>
+            <p class="text-white/50 text-xs">Fair distribution</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <p class="text-white/60 text-sm">Liquidity</p>
+            <p class="mt-2 text-2xl font-extrabold">40%</p>
+            <p class="text-white/50 text-xs">LP locked</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <p class="text-white/60 text-sm">Marketing</p>
+            <p class="mt-2 text-2xl font-extrabold">15%</p>
+            <p class="text-white/50 text-xs">Creators & collabs</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <p class="text-white/60 text-sm">CEX/Partnerships</p>
+            <p class="mt-2 text-2xl font-extrabold">10%</p>
+            <p class="text-white/50 text-xs">Listings & growth</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <p class="text-white/60 text-sm">Airdrops</p>
+            <p class="mt-2 text-2xl font-extrabold">5%</p>
+            <p class="text-white/50 text-xs">Community rewards</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <p class="text-white/60 text-sm">Taxes</p>
+            <p class="mt-2 text-2xl font-extrabold">0% / 0%</p>
+            <p class="text-white/50 text-xs">Buy / Sell</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <p class="text-white/60 text-sm">Vesting</p>
+            <p class="mt-2 text-2xl font-extrabold">Team: 0%</p>
+            <p class="text-white/50 text-xs">No team dump 🔒</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Buy -->
+    <section id="howto" class="py-20 border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-3 gap-10 items-start">
+          <div class="lg:col-span-1">
+            <h2 class="text-3xl md:text-4xl font-extrabold">How to Buy</h2>
+            <p class="mt-3 text-white/70">Default chain: <span class="font-semibold">Ethereum</span>. If you launch elsewhere, adjust the text and links below.</p>
+          </div>
+          <div class="lg:col-span-2 grid sm:grid-cols-2 gap-4">
+            <div class="glass rounded-3xl p-6">
+              <div class="text-xs text-white/60 tracking-widest uppercase">Step 1</div>
+              <h3 class="mt-1 font-bold text-lg">Create a Wallet</h3>
+              <p class="mt-2 text-white/70">Install <a href="https://metamask.io" class="underline" target="_blank">MetaMask</a> or use a mobile wallet like Trust Wallet.</p>
+            </div>
+            <div class="glass rounded-3xl p-6">
+              <div class="text-xs text-white/60 tracking-widest uppercase">Step 2</div>
+              <h3 class="mt-1 font-bold text-lg">Get ETH</h3>
+              <p class="mt-2 text-white/70">Buy ETH on an exchange or via on‑ramp, and send it to your wallet.</p>
+            </div>
+            <div class="glass rounded-3xl p-6">
+              <div class="text-xs text-white/60 tracking-widest uppercase">Step 3</div>
+              <h3 class="mt-1 font-bold text-lg">Join Presale</h3>
+              <p class="mt-2 text-white/70">Head to the presale and swap ETH for FUN. Confirm the contract matches.</p>
+            </div>
+            <div class="glass rounded-3xl p-6">
+              <div class="text-xs text-white/60 tracking-widest uppercase">Step 4</div>
+              <h3 class="mt-1 font-bold text-lg">Claim & Add Token</h3>
+              <p class="mt-2 text-white/70">After launch, claim your FUN and add the contract address to your wallet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap" class="py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-extrabold">Roadmap</h2>
+          <p class="mt-3 text-white/70">We keep it simple and ship in public.</p>
+        </div>
+        <div class="mt-10 grid lg:grid-cols-3 gap-4">
+          <div class="glass rounded-3xl p-6">
+            <div class="text-xs text-white/60 uppercase tracking-widest">Phase 1 — Q3 2025</div>
+            <h3 class="mt-1 font-bold text-lg">Launch & Community</h3>
+            <ul class="mt-3 space-y-2 text-white/80 text-sm list-disc list-inside">
+              <li>Website + socials live</li>
+              <li>Presale & LP lock</li>
+              <li>Coin listings (DexTools, Dexscreener)</li>
+            </ul>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <div class="text-xs text-white/60 uppercase tracking-widest">Phase 2 — Q4 2025</div>
+            <h3 class="mt-1 font-bold text-lg">Scale & Listings</h3>
+            <ul class="mt-3 space-y-2 text-white/80 text-sm list-disc list-inside">
+              <li>Creator partnerships</li>
+              <li>CEX outreach & marketing</li>
+              <li>Utility mini‑apps (memes, tipping)</li>
+            </ul>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <div class="text-xs text-white/60 uppercase tracking-widest">Phase 3 — 2026</div>
+            <h3 class="mt-1 font-bold text-lg">Ecosystem</h3>
+            <ul class="mt-3 space-y-2 text-white/80 text-sm list-disc list-inside">
+              <li>Community treasury</li>
+              <li>Merch + IRL events</li>
+              <li>More fun things™</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-extrabold">FAQ</h2>
+          <p class="mt-3 text-white/70">Straight answers to common questions.</p>
+        </div>
+        <div class="mt-10 grid md:grid-cols-2 gap-4">
+          <div class="glass rounded-3xl p-6">
+            <h3 class="font-semibold text-lg">Is FUNMEME audited?</h3>
+            <p class="mt-2 text-white/70">Audit will be published before launch. We’ll link it here.</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <h3 class="font-semibold text-lg">Is liquidity locked?</h3>
+            <p class="mt-2 text-white/70">Yes. LP will be locked at launch and proof will be posted.</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <h3 class="font-semibold text-lg">Any team tokens?</h3>
+            <p class="mt-2 text-white/70">No team allocation. We go community first.</p>
+          </div>
+          <div class="glass rounded-3xl p-6">
+            <h3 class="font-semibold text-lg">Contract renounced?</h3>
+            <p class="mt-2 text-white/70">We plan to renounce after launch milestones and safety checks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+        <div class="flex justify-center gap-3 text-sm">
+          <a href="https://t.me/funmeme" target="_blank" class="underline">Telegram</a>
+          <span>•</span>
+          <a href="https://x.com/funmeme" target="_blank" class="underline">X</a>
+          <span>•</span>
+          <a href="#" class="underline">Whitepaper</a>
+        </div>
+        <p class="mt-4 text-xs text-white/50 max-w-2xl mx-auto">Disclaimer: FUNMEME is a meme token with no intrinsic value and no expectation of financial return. Cryptocurrency involves risk. Always do your own research.</p>
+        <p class="mt-3 text-xs text-white/40">© <span id="year"></span> FUNMEME</p>
+      </div>
+    </footer>
+
+    <script>
+      // simple UI helpers
+      const mobileBtn = document.getElementById('openMenu');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileBtn) mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+      // progress demo — change these when live
+      const raised = 42000; // USD
+      const hardcap = 300000; // USD
+      const progress = Math.min(100, Math.round((raised / hardcap) * 100));
+      const bar = document.getElementById('progressBar');
+      const label = document.getElementById('raisedLabel');
+      if (bar) bar.style.width = progress + '%';
+      if (label) label.textContent = `$${raised.toLocaleString()} / $${hardcap.toLocaleString()}`;
+
+      // copy contract
+      const copyBtn = document.getElementById('copyBtn');
+      const contract = document.getElementById('contract');
+      if (copyBtn && contract) {
+        copyBtn.addEventListener('click', async () => {
+          try { await navigator.clipboard.writeText(contract.textContent.trim()); copyBtn.textContent = 'Copied!'; setTimeout(()=>copyBtn.textContent='Copy', 1200);
